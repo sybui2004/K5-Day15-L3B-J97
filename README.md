@@ -124,7 +124,8 @@ Nhóm dùng stack khác (Node, Streamlit, notebook…): sửa hàm `run_app()` t
 - **Claude Code** (Hưng): hỗ trợ code `tools.py` và màn hình duyệt `web.py` (Hưng đọc lại code); sau CP4 dựng demo giao diện `docs/ui-demo` (`claude-opus-5-5`, Hưng mở thử bằng trình duyệt); soạn nháp reflection của Hưng và sửa phần khai AI.
 - **Codex**: rà văn phong câu hỏi phỏng vấn (Sỹ); trả lời đoạn 11 của Y1, ghi riêng, không chấm (Việt Anh); sửa kế hoạch CP4 và bảng người nói (Sỹ).
 - **ChatGPT** (Việt Anh, task Y1): chạy tay đoạn chat chốt đơn để tìm lỗi trước khi viết tiêu chí chấm. Chấm `pass` bằng code (`eval/grade.py`), không dùng LLM.
-- Số liệu, trích dẫn phỏng vấn không do AI tạo. Ngoài các việc đã ghi trong [docs/ai-usage.md](docs/ai-usage.md), Hưng, An không dùng AI (An xác nhận 28/11; Hưng xác nhận lại tối 28/11).
+- **Cursor** (An): soạn `eval/grade.py`, chép số lượt chạy, sửa `agent.py` theo review PR #46; soạn nháp reflection. An tự chạy eval và giữ câu trượt.
+- Số liệu, trích dẫn phỏng vấn không do AI tạo. Ngoài các việc đã ghi trong [docs/ai-usage.md](docs/ai-usage.md), Hưng, An không dùng AI (An xác nhận 28/11; Hưng xác nhận lại tối 28/11; An khai thêm tối 28/11).
 
 ## File mẫu — điền ở bước nào
 
