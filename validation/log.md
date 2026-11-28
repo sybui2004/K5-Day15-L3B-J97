@@ -4,17 +4,15 @@
 > Không ghi tên: ghi vai. Hành vi quan sát được nặng hơn lời nói; toàn lời khen = phiên chưa đạt, giao việc khó hơn.
 > Người dùng thử **không thay được** bằng chứng pain ở `evidence/`.
 
+**Tính đến 28/11/2026: chưa có người ngoài nhóm ngồi thử.** Bảng để trống.
+
 | Người thử (vai) | Việc giao (theo kết quả, không theo nút) | Quan sát (làm gì đầu tiên, chỗ do dự, chỗ hiểu sai) | Trích nguyên văn | Mức nghiêm trọng (cao / vừa / thấp) |
 |---|---|---|---|---|
 | | | | | |
-| | | | | |
-| | | | | |
 
-Câu hỏi sau: *"Nếu mai không được dùng nữa, bạn thấy: rất tiếc / hơi tiếc / không sao?"* → __ / __ / __
+Câu hỏi sau: *"Nếu mai không được dùng nữa, bạn thấy: rất tiếc / hơi tiếc / không sao?"* → chưa hỏi
 
 ## Tổng hợp
 
-- Chủ đề lặp nhiều nhất: __
-- Sửa gì trước demo (ghi `spec.md` §10): __
-- Giữ gì và vì sao: __
-- Để dành sau: __
+- Chưa có phiên thử nên chưa có chủ đề lặp hay phản hồi người dùng.
+- Màn hình duyệt giữ nguyên, không sửa code: chưa có quan sát từ người dùng thử để làm căn cứ thay đổi.
